@@ -1,0 +1,632 @@
+{
+    "7": {
+        "title": "Week 7 Assignment",
+        "questions": [
+            {
+                "question": "According to the Blake & Mouton Managerial Grid, which leadership style scores high concern for people and high concern for production?",
+                "options": [
+                    "Impoverished Management",
+                    "Country Club Management",
+                    "Team Management",
+                    "Authority\u2013Compliance Management"
+                ],
+                "correct": "Team Management"
+            },
+            {
+                "question": "According to the Blake & Mouton Managerial Grid, identify the leadership style:<br>\u201cA manager who balances concern for people and concern for production, but does<br>not excel in either .\"",
+                "options": [
+                    "Impoverished Management",
+                    "Middle-of-the-Road Management",
+                    "Authority\u2013Compliance Management",
+                    "Team Management"
+                ],
+                "correct": "Middle-of-the-Road Management"
+            },
+            {
+                "question": "In the Blake & Mouton Managerial Grid, the \u201c1,9\u201d style is best described as:",
+                "options": [
+                    "Country Club Management",
+                    "Team Management",
+                    "Authority\u2013Compliance Management",
+                    "Middle-of-the-Road Management"
+                ],
+                "correct": "Country Club Management"
+            },
+            {
+                "question": "A leader who prioritizes a pleasant work environment and avoids conflict, sometimes at the cost of productivity, represents which leadership style?",
+                "options": [
+                    "Team Management",
+                    "Impoverished Management",
+                    "Country Club Management",
+                    "Authority\u2013Compliance Management"
+                ],
+                "correct": "Country Club Management"
+            },
+            {
+                "question": "According to the Blake & Mouton Managerial Grid, a manager who emphasizes teamwork, mutual trust, and high productivity follows which style?",
+                "options": [
+                    "Team Management",
+                    "Authority\u2013Compliance Management",
+                    "Impoverished Management",
+                    "Country Club Management"
+                ],
+                "correct": "Team Management"
+            },
+            {
+                "question": "If subordinates were highly experienced and tasks routine, what would be the best span of control?",
+                "options": [
+                    "Very narrow",
+                    "Narrow",
+                    "Wide",
+                    "No span required"
+                ],
+                "correct": "Wide"
+            },
+            {
+                "question": "A company operates in Asia, Europe, and North America, and each region has its own HR, marketing, and operations teams. This company is using which departmentation method?",
+                "options": [
+                    "Product Departmentation",
+                    "Functional Departmentation",
+                    "Geographic Departmentation",
+                    "Customer Departmentation"
+                ],
+                "correct": "Geographic Departmentation"
+            },
+            {
+                "question": "A supervisor offers extra paid leave for meeting sales targets. This is an example of:",
+                "options": [
+                    "Referent power",
+                    "Legitimate power",
+                    "Coercive power",
+                    "Reward power"
+                ],
+                "correct": "Reward power"
+            },
+            {
+                "question": "The concept of 'Employee Empowerment' implies that:",
+                "options": [
+                    "Decision-making authority is restricted only to top management",
+                    "Employees and teams are entrusted with autonomy to make work-related decisions",
+                    "Employees are excluded from planning and policy formulation",
+                    "Employees function only under close supervision"
+                ],
+                "correct": "Employees and teams are entrusted with autonomy to make work-related decisions"
+            },
+            {
+                "question": "\u201cEmployees and management share decision-making authority\u201d refers to which level?",
+                "options": [
+                    "Joint decision-making",
+                    "Informal participation",
+                    "Mandatory participation",
+                    "Consultation"
+                ],
+                "correct": "Joint decision-making"
+            }
+        ]
+    },
+    "8": {
+        "title": "Week 8 Assignment",
+        "questions": [
+            {
+                "question": "Which management function focuses on placing the right people in the right jobs through recruitment, selection, training, and development?",
+                "options": [
+                    "Planning",
+                    "Organising",
+                    "Staffing",
+                    "Controlling"
+                ],
+                "correct": "Staffing"
+            },
+            {
+                "question": "Recruitment is best defined as the process of:",
+                "options": [
+                    "Attracting potential applicants for available jobs",
+                    "Choosing the most suitable candidate",
+                    "Training employees after selection",
+                    "Evaluating employee performance"
+                ],
+                "correct": "Attracting potential applicants for available jobs"
+            },
+            {
+                "question": "The primary objective of organizational socialization is to:",
+                "options": [
+                    "Improve employee adjustment and retention",
+                    "Reduce training costs",
+                    "Eliminate performance appraisal",
+                    "Increase competition among employees"
+                ],
+                "correct": "Improve employee adjustment and retention"
+            },
+            {
+                "question": "A newly recruited engineer realizes that the actual job demands differ from what was<br>communicated during recruitment. She seeks guidance from colleagues to adapt to the<br>work culture.<br>Which stage of socialization is she experiencing?",
+                "options": [
+                    "Encounter",
+                    "Pre-arrival",
+                    "Metamorphosis",
+                    "Separation"
+                ],
+                "correct": "Encounter"
+            },
+            {
+                "question": "Which strategy emphasizes continuing current operations without major expansion or<br>retrenchment?",
+                "options": [
+                    "Stability strategy",
+                    "Growth strategy",
+                    "Retrenchment strategy",
+                    "Diversification strategy"
+                ],
+                "correct": "Stability strategy"
+            },
+            {
+                "question": "Performance management is described as:",
+                "options": [
+                    "A continuous, integrated process of identifying, measuring, and developing performance aligned with organizational goals",
+                    "A yearly evaluation conducted by HR managers",
+                    "A method to eliminate the need for formal appraisals",
+                    "A system focusing mainly on employee traits"
+                ],
+                "correct": "A continuous, integrated process of identifying, measuring, and developing performance aligned with organizational goals"
+            },
+            {
+                "question": "An employee is rewarded with additional pay based on the number of units produced<br>beyond the standard output. This compensation method is known as:",
+                "options": [
+                    "Piece-rate incentive",
+                    "Merit pay",
+                    "Profit sharing",
+                    "Indirect compensation"
+                ],
+                "correct": "Piece-rate incentive"
+            },
+            {
+                "question": "Which of the following combinations BEST represents the foundation of the Behaviorally<br>Anchored Rating Scale?",
+                "options": [
+                    "Behavioral statements and rating dimensions",
+                    "Quantitative targets and incentives",
+                    "Essay reports and supervisor opinions",
+                    "Ranking procedures and forced distribution"
+                ],
+                "correct": "Behavioral statements and rating dimensions"
+            },
+            {
+                "question": "Which performance appraisal method involves systematic documentation of significant<br>employee behaviors over a period of time?",
+                "options": [
+                    "Critical Incidents Method",
+                    "Forced Distribution",
+                    "Trait Rating Scale",
+                    "Ranking Method"
+                ],
+                "correct": "Critical Incidents Method"
+            },
+            {
+                "question": "A firm decides to maintain its present market position and focus on operational efficiency<br>rather than entering new markets or launching new products.<br>This approach reflects a:",
+                "options": [
+                    "Stability strategy",
+                    "Renewal strategy",
+                    "Horizontal integration strategy",
+                    "Growth strategy"
+                ],
+                "correct": "Stability strategy"
+            }
+        ]
+    },
+    "9": {
+        "title": "Week 9 Assignment",
+        "questions": [
+            {
+                "question": "To achieve quarterly targets, a regional sales head works directly with frontline sales<br>supervisors. This relationship represents:",
+                "options": [
+                    "Vertical coordination",
+                    "Horizontal coordination",
+                    "External coordination",
+                    "Functional coordination"
+                ],
+                "correct": "Vertical coordination"
+            },
+            {
+                "question": "Career counseling primarily assists employees by:",
+                "options": [
+                    "Helping them plan personal finances",
+                    "Addressing work-related challenges and career concerns",
+                    "Guaranteeing promotions",
+                    "Resolving disciplinary issues"
+                ],
+                "correct": "Addressing work-related challenges and career concerns"
+            },
+            {
+                "question": "He/ She enjoys analytical problem-solving, but his role involves repetitive administrative tasks. Over time, he feels disengaged and considers leaving the organization.<br>This situation is BEST explained by:",
+                "options": [
+                    "Mismatch between personal interests and job role",
+                    "Ineffective performance evaluation",
+                    "Absence of career counseling",
+                    "Lack of monetary incentives"
+                ],
+                "correct": "Mismatch between personal interests and job role"
+            },
+            {
+                "question": "Reciprocal coordination is used when:",
+                "options": [
+                    "Output of one unit becomes input of another and flows back cyclically",
+                    "All decisions are centralized",
+                    "No coordination is needed",
+                    "Units operate independently"
+                ],
+                "correct": "Output of one unit becomes input of another and flows back cyclically"
+            },
+            {
+                "question": "Which level of management primarily requires tactical and administrative skills to translate organizational strategies into action plans?",
+                "options": [
+                    "Top management",
+                    "Lower management",
+                    "Supervisory level",
+                    "Middle management"
+                ],
+                "correct": "Middle management"
+            },
+            {
+                "question": "The primary purpose of career counseling is to assist employees in:",
+                "options": [
+                    "Identifying and resolving work-related and career concerns",
+                    "Handling formal complaints",
+                    "Securing immediate promotions",
+                    "Managing personal finances"
+                ],
+                "correct": "Identifying and resolving work-related and career concerns"
+            },
+            {
+                "question": "Alan prefers analytical and creative tasks, but his role mainly involves repetitive clerical work. Over time, he feels disengaged and starts looking for other job opportunities.<br>Which career planning concept BEST explains this situation?",
+                "options": [
+                    "Ineffective performance appraisal",
+                    "Absence of career counseling",
+                    "Inadequate compensation structure",
+                    "Mismatch between individual abilities and job demands"
+                ],
+                "correct": "Mismatch between individual abilities and job demands"
+            },
+            {
+                "question": "Which statement is TRUE about contemporary career planning?",
+                "options": [
+                    "It is solely the organization's responsibility",
+                    "It is solely the employee\u2019s responsibility",
+                    "It is a shared responsibility between employee and organization",
+                    "It depends only on industry type"
+                ],
+                "correct": "It is a shared responsibility between employee and organization"
+            },
+            {
+                "question": "Which managerial behavior is LEAST supportive of effective coordination?",
+                "options": [
+                    "Active listening",
+                    "Empathy toward subordinates",
+                    "Avoiding communication across departments",
+                    "Encouraging shared goals"
+                ],
+                "correct": "Avoiding communication across departments"
+            },
+            {
+                "question": "The head of a manufacturing firm regularly interacts with environmental regulators to ensure the company complies with new pollution control norms.<br>This situation best illustrates:",
+                "options": [
+                    "Functional integration",
+                    "External coordination",
+                    "Departmental coordination",
+                    "Vertical coordination"
+                ],
+                "correct": "External coordination"
+            }
+        ]
+    },
+    "10": {
+        "title": "Week 10 Assignment",
+        "questions": [
+            {
+                "question": "A project manager with a strong task-oriented leadership style is assigned to a project where tasks are clearly defined and the leader has strong authority. The team performs exceptionally well under this arrangement.<br>According to Fiedler\u2019s theory, this effectiveness is mainly due to:",
+                "options": [
+                    "A good match between the leader\u2019s style and situational factors",
+                    "The leader\u2019s ability to change leadership style",
+                    "High follower motivation",
+                    "Flexible organizational culture"
+                ],
+                "correct": "A good match between the leader\u2019s style and situational factors"
+            },
+            {
+                "question": "Contingency theory states that leadership effectiveness depends on:",
+                "options": [
+                    "A universal leadership style",
+                    "Environmental and situational variables",
+                    "Only follower maturity",
+                    "Only task complexity"
+                ],
+                "correct": "Environmental and situational variables"
+            },
+            {
+                "question": "According to Path\u2013Goal Theory, directive leadership is most suitable when the task is:",
+                "options": [
+                    "Intrinsically satisfying",
+                    "Highly unstructured",
+                    "Highly structured",
+                    "Boring but clear"
+                ],
+                "correct": "Highly unstructured"
+            },
+            {
+                "question": "Participative leadership involves:",
+                "options": [
+                    "Setting tough goals",
+                    "Consulting employees in decisions",
+                    "Monitoring rule deviations",
+                    "Ignoring employees' opinions"
+                ],
+                "correct": "Consulting employees in decisions"
+            },
+            {
+                "question": "A project leader works with a team where relations are very good, tasks are unstructured, and position power is moderate.  According to Fiedler, which leadership style is most appropriate?",
+                "options": [
+                    "Relationship-oriented leadership",
+                    "Task-oriented leadership",
+                    "Transactional leadership",
+                    "Situationally flexible leadership"
+                ],
+                "correct": "Relationship-oriented leadership"
+            },
+            {
+                "question": "Adding more similar tasks and responsibilities at the same hierarchical level to an employee\u2019s job is known as:",
+                "options": [
+                    "Job Enlargement",
+                    "Job Enrichment",
+                    "Job Evaluation",
+                    "Job Rotation"
+                ],
+                "correct": "Job Enlargement"
+            },
+            {
+                "question": "In the control process, correcting deviations from set standards is known as _____.",
+                "options": [
+                    "Reporting",
+                    "Taking Corrective Action",
+                    "Measurement",
+                    "Standard Setting"
+                ],
+                "correct": "Taking Corrective Action"
+            },
+            {
+                "question": "The technique of increasing task variety by adding more activities at the same<br>organizational level is called:",
+                "options": [
+                    "Job Enrichment",
+                    "Job Rotation",
+                    "Job Enlargement",
+                    "Job Evaluation"
+                ],
+                "correct": "Job Enlargement"
+            },
+            {
+                "question": "Breaking down organizational work into distinct units or sections and assigning them to groups is called:",
+                "options": [
+                    "Delegation",
+                    "Centralization",
+                    "Staffing",
+                    "Departmentation"
+                ],
+                "correct": "Departmentation"
+            },
+            {
+                "question": "Which management function focuses on measuring actual results, comparing them with planned targets, and taking corrective action?",
+                "options": [
+                    "Planning",
+                    "Organizing",
+                    "Directing",
+                    "Controlling"
+                ],
+                "correct": "Controlling"
+            }
+        ]
+    },
+    "11": {
+        "title": "Week 11 Assignment",
+        "questions": [
+            {
+                "question": "He believes he communicates very clearly during meetings. However, his team reports that he frequently uses technical jargon that confuses others. Rahul becomes aware of this only after receiving peer feedback.<br>Which Johari Window area is primarily reduced through this feedback?",
+                "options": [
+                    "Open Area \u2013 because everyone already knew it",
+                    "Blind Area \u2013 because others knew it, but Rahul did not",
+                    "Hidden Area \u2013 because Rahul concealed it intentionally",
+                    "Unknown Area \u2013 because it was unknown to all"
+                ],
+                "correct": "Blind Area \u2013 because others knew it, but Rahul did not"
+            },
+            {
+                "question": "A manager evaluates multiple alternatives, examines data objectively, and chooses the<br>most rational solution without emotional bias.<br>This behavior reflects which ego state?",
+                "options": [
+                    "Nurturing Parent",
+                    "Critical Parent",
+                    "Adult",
+                    "Free Child"
+                ],
+                "correct": "Adult"
+            },
+            {
+                "question": "Statements such as \u201cYou must follow the rules exactly\u201d and \u201cThat\u2019s unacceptable behavior\u201d are MOST characteristic of which ego state?",
+                "options": [
+                    "Adapted Child",
+                    "Free Child",
+                    "Adult",
+                    "Critical Parent"
+                ],
+                "correct": "Critical Parent"
+            },
+            {
+                "question": "Assertion (A): Using e-mail to communicate highly ambiguous information can lead<br>to oversimplification.<br>Reason (R): E-mail is a low-rich medium that cannot effectively handle multiple cues.",
+                "options": [
+                    "Both A and R are true, and R is the correct explanation of A",
+                    "Both A and R are true, but R is NOT the correct explanation of A",
+                    "A is true but R is false",
+                    "A is false but R is true"
+                ],
+                "correct": "Both A and R are true, and R is the correct explanation of A"
+            },
+            {
+                "question": "In which communication network does one individual act as the central hub, controlling all information flow?",
+                "options": [
+                    "Chain",
+                    "Circle",
+                    "All-channel",
+                    "Wheel"
+                ],
+                "correct": "Wheel"
+            },
+            {
+                "question": "Which statement BEST distinguishes instant messaging from email in organizations?",
+                "options": [
+                    "Instant messaging is less interactive",
+                    "Email is more informal than instant messaging",
+                    "Instant messaging enables rapid, simultaneous interactions",
+                    "Email supports real-time group discussions better"
+                ],
+                "correct": "Instant messaging enables rapid, simultaneous interactions"
+            },
+            {
+                "question": "A leader needs to discuss layoffs with employees, ensuring emotional support and two-way communication. According to Media Richness Theory, the most appropriate medium is:",
+                "options": [
+                    "Email",
+                    "Voice note",
+                    "Internal newsletter",
+                    "Face-to-face meeting"
+                ],
+                "correct": "Face-to-face meeting"
+            },
+            {
+                "question": "According to the \u2018Media Richness Model\u2019, which of the following communication channels is most appropriate for conveying highly complex and ambiguous information?",
+                "options": [
+                    "Email",
+                    "Fax",
+                    "Text message",
+                    "Face-to-face dialogue"
+                ],
+                "correct": "Face-to-face dialogue"
+            },
+            {
+                "question": "After hearing rumors about possible layoffs, employees trust information shared by colleagues more than the official email from management.<br>Why is grapevine communication perceived as more credible in this situation?",
+                "options": [
+                    "It is always accurate",
+                    "It follows formal authority",
+                    "It spreads informally and emotionally across levels",
+                    "It is legally verified"
+                ],
+                "correct": "It spreads informally and emotionally across levels"
+            },
+            {
+                "question": "A team introduces regular feedback sessions and open discussions, resulting in increased trust and transparency. Which outcome is MOST likely?",
+                "options": [
+                    "Expansion of the Blind Area",
+                    "Reduction of the Open Area",
+                    "Increase in the Unknown Area",
+                    "Expansion of the Open Area"
+                ],
+                "correct": "Expansion of the Open Area"
+            }
+        ]
+    },
+    "12": {
+        "title": "Week 12 Assignment",
+        "questions": [
+            {
+                "question": "Which of the following statement are TRUE in respect effective change<br>management in the organizations  :<br>i. Organizational should have structural rigidity<br>ii Organizations should not have any focus on learning<br>iii. Organization should have emphasis on learning, scope for flexibility in order to learn,<br>adapt and change<br>iv Emphasis on learning will lead to innovation and creativity",
+                "options": [
+                    "Organizational should have structural rigidity",
+                    "Organisation should have emphasis on learning, scope for flexibility in order to learn, adapt and change and Emphasis on learning will lead to innovation and creativity",
+                    "Organization should not have any focus on learning and Emphasis on learning will lead to innovation and creativity",
+                    "All of these"
+                ],
+                "correct": "Organisation should have emphasis on learning, scope for flexibility in order to learn, adapt and change and Emphasis on learning will lead to innovation and creativity"
+            },
+            {
+                "question": "Select the relevant factor that can result in organizational inertia",
+                "options": [
+                    "Risk taking ability",
+                    "Desire to minimize the rewards",
+                    "Excessive cultural adhocracy",
+                    "Risk aversion"
+                ],
+                "correct": "Risk aversion"
+            },
+            {
+                "question": "As per Weitsal and Johnson model, what are the stages/ phases involved in \u2018DECLINE\u2019 in<br>an organization?",
+                "options": [
+                    "Blinded \u2192 Inaction \u2192 Faulty Action \u2192 Crisis \u2192 Dissolution",
+                    "Faulty Action \u2192 Blinded \u2192 Crisis \u2192 Inaction \u2192 Dissolution",
+                    "Blinded \u2192 Faulty Action \u2192 Dissolution \u2192 Crisis \u2192 Inaction",
+                    "Inaction \u2192 Blinded \u2192 Crisis \u2192 Dissolution \u2192 Faulty Action"
+                ],
+                "correct": "Blinded \u2192 Inaction \u2192 Faulty Action \u2192 Crisis \u2192 Dissolution"
+            },
+            {
+                "question": "Match the following Organizational Development (OD) interventions with their correct descriptions:<br>Column A (Interventions)<br>Intergroup Training<br>Organizational Mirroring<br>Process Consultation<br>Sensitivity / T-Group Training<br>Column B (Descriptions)<br>a. Helps different departments understand mutual problems and improve coordination<br>b. A consultant helps members gain insight into their behavior through unstructured group interactions<br>c. External consultant gathers feedback from various groups about how they perceive a focal group<br>d. A consultant works with a group to improve communication, decision-making, and interpersonal processes",
+                "options": [
+                    "1\u2013a, 2\u2013c, 3\u2013d, 4\u2013b",
+                    "1\u2013b, 2\u2013d, 3\u2013c, 4\u2013a",
+                    "1\u2013c, 2\u2013b, 3\u2013a, 4\u2013d",
+                    "1\u2013d, 2\u2013a, 3\u2013b, 4\u2013c"
+                ],
+                "correct": "1\u2013a, 2\u2013c, 3\u2013d, 4\u2013b"
+            },
+            {
+                "question": "Which set BEST represents individual-level sources of resistance to change?",
+                "options": [
+                    "Habit, fear of the unknown, selective perception",
+                    "Group norms, power politics, organizational structure",
+                    "Departmental conflicts and role ambiguity",
+                    "Leadership style and authority patterns"
+                ],
+                "correct": "Habit, fear of the unknown, selective perception"
+            },
+            {
+                "question": "Which managerial approach is MOST effective in reducing employee resistance<br>during change?",
+                "options": [
+                    "Educating employees about the change",
+                    "Involving employees in decision-making",
+                    "Providing emotional and technical support",
+                    "All of the these"
+                ],
+                "correct": "All of the these"
+            },
+            {
+                "question": "In Lewin\u2019s change model, the unfreezing stage mainly focuses on:",
+                "options": [
+                    "Measuring post-change outcomes",
+                    "Institutionalizing new practices",
+                    "Preparing employees psychologically for change",
+                    "Replacing old systems immediately"
+                ],
+                "correct": "Preparing employees psychologically for change"
+            },
+            {
+                "question": "Before introducing a new work-from-home policy, management communicates the limitations of the existing system and builds urgency.<br>This activity reflects which stage of Lewin\u2019s model?",
+                "options": [
+                    "Change",
+                    "Refreeze",
+                    "Unfreeze",
+                    "Evaluation"
+                ],
+                "correct": "Unfreeze"
+            },
+            {
+                "question": "Which sequence BEST describes Lewin\u2019s three-stage change process?",
+                "options": [
+                    "Awareness \u2192 Adoption \u2192 Stabilization",
+                    "Diagnosis \u2192 Action \u2192 Evaluation",
+                    "Unfreeze \u2192 Change \u2192 Refreeze",
+                    "Plan \u2192 Execute \u2192 Control"
+                ],
+                "correct": "Unfreeze \u2192 Change \u2192 Refreeze"
+            },
+            {
+                "question": "Employees oppose a new appraisal system because they fear it may reduce their authority and influence.<br>This resistance is MOST related to:",
+                "options": [
+                    "Habit",
+                    "Power and conflict",
+                    "Lack of communication",
+                    "Technological complexity"
+                ],
+                "correct": "Power and conflict"
+            }
+        ]
+    }
+}
